@@ -66,18 +66,6 @@
 
 ---
 
-### 🧠 Featured Projects
-
-- 📊 **WhatsApp ChatStats Tool**  
-  CLI tool in Python for analyzing exported WhatsApp chats: message count, media ratio, emoji frequency.  
-  [GitHub Repo →](https://github.com/ataberkcemunal/ChatStatsForWhatsApp)
-
-- ☁️ **Cloud-Based Markdown Notebook**  
-  Real-time collaborative Markdown editor built with React, Node.js, Docker, and Kubernetes.  
-  [GitHub Repo →](https://github.com/ataberkcemunal/CloudComputingProject)
-
----
-
 ### 📊 GitHub Stats
 
 <p align="center">
