@@ -33,9 +33,6 @@
 | 🎵 [**tiktok-downloader**](https://github.com/ataberkcemunal/tiktok-downloader) | Userscript downloading TikTok videos & photo posts in best quality, no watermark | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 | 𝕏 [**x-downloader**](https://github.com/ataberkcemunal/x-downloader) | Userscript saving every photo & video from X posts in best quality | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 | 🔋 [**BatteryRemainingTime-Raycast**](https://github.com/ataberkcemunal/BatteryRemainingTime-Raycast) | Raycast extension showing remaining battery time & battery health in the menu bar | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
-| 🎓 [**SU-GPA-CALCULATOR**](https://github.com/ataberkcemunal/SU-GPA-CALCULATOR) | GPA calculator for Sabancı University students from transcript PDFs (SU Credits & ECTS) | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| ☁️ [**CloudComputingProject**](https://github.com/ataberkcemunal/CloudComputingProject) | Cloud-native real-time collaborative markdown notebook on Kubernetes & Google Cloud | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) |
-| 🎡 [**RiskChamber**](https://github.com/ataberkcemunal/RiskChamber) | A risk-and-reward wheel game for Android | ![Unity](https://img.shields.io/badge/-Unity-000000?style=flat-square&logo=unity&logoColor=white) |
 
 ---
 
