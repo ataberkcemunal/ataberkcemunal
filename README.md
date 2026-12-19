@@ -35,8 +35,6 @@
 | 𝕏 [**x-downloader**](https://github.com/ataberkcemunal/x-downloader) | Userscript saving every photo & video from X posts in best quality | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 | 🔋 [**BatteryRemainingTime-Raycast**](https://github.com/ataberkcemunal/BatteryRemainingTime-Raycast) | Raycast extension showing remaining battery time & battery health in the menu bar | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 
-**Fork** · [raycast-extensions](https://github.com/ataberkcemunal/raycast-extensions) · My fork of the official [Raycast extensions repository](https://github.com/raycast/extensions).
-
 ---
 
 ### 🔧 Tech Stack
