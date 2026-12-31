@@ -1,27 +1,47 @@
-# Hi, I'm Ataberk 👋
+<p>
+  <picture>
+    <source media="(max-width: 650px)" srcset="assets/istanbul-mobile.png">
+    <img src="assets/istanbul.png" alt="Hi, I'm Ataberk. I'm based in İstanbul, Türkiye." width="100%">
+  </picture>
+</p>
 
-Computer Science & Engineering graduate (Finance minor) from Sabancı University, based in İstanbul.
+I build **native macOS apps**, **userscripts**, and **web tools**. I’m also interested in AI agents and fintech.\
+I earned my Computer Science & Engineering degree at Sabancı University, with a minor in Finance.
 
-I build small, polished tools: native macOS apps, userscripts and web apps. I'm also interested in AI agents and the intersection of tech and finance.
+<p>
+  <a href="https://www.linkedin.com/in/ataberkcemunal/"><img src="assets/linkedin.svg" alt="LinkedIn" width="124" height="38"></a>&nbsp;
+  <a href="mailto:unalataberkcem@gmail.com"><img src="assets/email.svg" alt="Email" width="104" height="38"></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/ataberkcemunal/) · [Email](mailto:unalataberkcem@gmail.com)
+## <img src="assets/apps.svg" width="26" height="26" align="absmiddle" alt=""> Apps
 
-## Projects
+**[Portfolio Tracker](https://github.com/ataberkcemunal/portfolio-tracker)** `TypeScript`\
+Track investments, cash flow, debt, and spending across currencies, offline or in a private web app.
 
-### Apps
+**[Lumos](https://github.com/ataberkcemunal/Lumos)** `Swift`\
+Control WiZ lights from the macOS menu bar.
 
-- 📈 **[Portfolio Tracker](https://github.com/ataberkcemunal/portfolio-tracker)**: Track investments, cash flow, debt and spending across currencies, offline or as a private web app. `TypeScript`
-- 💡 **[Lumos](https://github.com/ataberkcemunal/Lumos)**: macOS app and menu bar controller for WiZ smart lights. `Swift`
-- 🖥️ **[BlackScreen](https://github.com/ataberkcemunal/BlackScreen)**: Turn off your MacBook screen while you watch on an external monitor. `Swift`
+**[BlackScreen](https://github.com/ataberkcemunal/BlackScreen)** `Swift`\
+Turn off your MacBook’s built-in screen while using an external monitor.
 
-### Userscripts
+## <img src="assets/userscripts.svg" width="26" height="26" align="absmiddle" alt=""> Userscripts
 
-- 🎬 **[Video Downloader](https://github.com/ataberkcemunal/video-downloader)**: Capture web videos (MP4, HLS, DASH, MSE) and merge audio and video in the browser. `JavaScript`
-- 📸 **[Instagram Downloader](https://github.com/ataberkcemunal/instagram-downloader)**: Download buttons for photos, videos, stories and highlights. `JavaScript`
-- 🎵 **[TikTok Downloader](https://github.com/ataberkcemunal/tiktok-downloader)**: Save videos and photo posts in the best available quality, without the watermark. `JavaScript`
-- 𝕏 **[X Downloader](https://github.com/ataberkcemunal/x-downloader)**: Save every photo and video in a post in the best available quality. `JavaScript`
+**[Video Downloader](https://github.com/ataberkcemunal/video-downloader)** `JavaScript`\
+Capture MP4, HLS, DASH, and MSE videos and merge separate tracks in your browser.
 
-### Data & visualization
+**[Instagram Downloader](https://github.com/ataberkcemunal/instagram-downloader)** `JavaScript`\
+Save photos, videos, stories, and highlights directly from Instagram.
 
-- 🗺️ **[Türkiye Etnik Haritası](https://github.com/ataberkcemunal/turkiye-etnik-haritasi)**: Interactive vector atlas of Türkiye ([live demo](https://ataberkcemunal.github.io/turkiye-etnik-haritasi/)). `JavaScript`
-- 📊 **[ChatStatsForWhatsApp](https://github.com/ataberkcemunal/ChatStatsForWhatsApp)**: Detailed statistics from WhatsApp chat exports. `Python`
+**[TikTok Downloader](https://github.com/ataberkcemunal/tiktok-downloader)** `JavaScript`\
+Save videos and photo posts in the best available quality without a watermark.
+
+**[X Downloader](https://github.com/ataberkcemunal/x-downloader)** `JavaScript`\
+Download every photo and video in a post at the highest available quality.
+
+## <img src="assets/data.svg" width="26" height="26" align="absmiddle" alt=""> Data & visualization
+
+**[Türkiye Etnik Haritası](https://github.com/ataberkcemunal/turkiye-etnik-haritasi)** `JavaScript`\
+Explore an interactive vector atlas of Türkiye. [Live demo ↗](https://ataberkcemunal.github.io/turkiye-etnik-haritasi/)
+
+**[ChatStatsForWhatsApp](https://github.com/ataberkcemunal/ChatStatsForWhatsApp)** `Python`\
+Turn Turkish WhatsApp chat exports into PDF reports on message counts, activity, and emoji use.

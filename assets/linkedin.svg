@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="38" viewBox="0 0 124 38">
+  <title>LinkedIn</title>
+  <path fill="#084389" d="M6 3h112v3h3v3h3v23h-3v3h-3v3H6v-3H3v-3H0V9h3V6h3z"/>
+  <path fill="#0a66c2" d="M6 0h112v3h3v3h3v23h-3v3h-3v3H6v-3H3v-3H0V6h3V3h3z"/>
+  <g fill="white">
+    <rect x="16" y="8" width="19" height="19" rx="2"/>
+    <text x="43" y="23" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold">LinkedIn</text>
+  </g>
+  <g fill="#0a66c2">
+    <circle cx="20.6" cy="12.7" r="1.64"/>
+    <path d="M19.2 15.4H22v8.7h-2.8zm4.6 0h2.7v1.2c.5-.9 1.5-1.5 2.8-1.5 2.7 0 3.2 1.7 3.2 4v5h-2.8v-4.4c0-1.1-.1-2.1-1.4-2.1-1.5 0-1.7 1.1-1.7 2.2v4.3h-2.8z"/>
+  </g>
+</svg>
