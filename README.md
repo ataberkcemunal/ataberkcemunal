@@ -29,7 +29,7 @@ Black out the MacBook display while keeping external monitors active. Notificati
 ## <img src="assets/userscripts.svg" width="26" height="26" align="absmiddle" alt=""> Userscripts
 
 **[Instagram Downloader](https://github.com/ataberkcemunal/instagram-downloader)** &nbsp;<img src="assets/languages/javascript.svg" width="18" height="18" align="absmiddle" alt="JavaScript" title="JavaScript">\
-Browse profile galleries and save posts, Reels, stories, and highlights in batches. The **[follower tracker](https://github.com/ataberkcemunal/instagram-downloader#follow-and-follower-tracker-takip-takibi)** compares scans to show new followers, unfollows, username changes, and who doesn’t follow back.
+Browse profile galleries and save posts, Reels, stories, and highlights in batches. The follower tracker compares scans to show new followers, unfollows, username changes, and who doesn’t follow back.
 
 **[Video Downloader](https://github.com/ataberkcemunal/video-downloader)** &nbsp;<img src="assets/languages/javascript.svg" width="18" height="18" align="absmiddle" alt="JavaScript" title="JavaScript">\
 Capture MP4, HLS, DASH, and MSE video or record live streams. Choose audio and subtitles, then merge tracks into an MP4 in the browser without FFmpeg.
