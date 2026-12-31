@@ -5,8 +5,10 @@
   </picture>
 </p>
 
-I build **native macOS apps**, **userscripts**, and **web tools**. I’m also interested in AI agents and fintech.\
-I earned my Computer Science & Engineering degree at Sabancı University, with a minor in Finance.
+I build **native macOS apps**, **userscripts**, and **web tools**. I’m also interested in AI agents and fintech.
+
+🎓 **Sabancı University** · Computer Science & Engineering, Finance minor\
+🏫 **Kabataş Erkek Lisesi**
 
 <p>
   <a href="https://www.linkedin.com/in/ataberkcemunal/"><img src="assets/linkedin.svg" alt="LinkedIn" width="124" height="38"></a>&nbsp;
@@ -15,33 +17,33 @@ I earned my Computer Science & Engineering degree at Sabancı University, with a
 
 ## <img src="assets/apps.svg" width="26" height="26" align="absmiddle" alt=""> Apps
 
-**[Portfolio Tracker](https://github.com/ataberkcemunal/portfolio-tracker)** `TypeScript`\
-Track investments, cash flow, debt, and spending across currencies, offline or in a private web app.
+**[Portfolio Tracker](https://github.com/ataberkcemunal/portfolio-tracker)** &nbsp;<img src="assets/languages/typescript.svg" width="18" height="18" align="absmiddle" alt="TypeScript" title="TypeScript">\
+Track investments, cash flow, debt, and spending across currencies, offline or in a private web app. Separate price changes from currency effects and compare returns with a money market fund.
 
-**[Lumos](https://github.com/ataberkcemunal/Lumos)** `Swift`\
-Control WiZ lights from the macOS menu bar.
+**[Lumos](https://github.com/ataberkcemunal/Lumos)** &nbsp;<img src="assets/languages/swift.svg" width="18" height="18" align="absmiddle" alt="Swift" title="Swift">\
+Control two WiZ lights together or separately from the macOS menu bar. Adjust brightness, color, and warmth over the local network and save favorites without a cloud account.
 
-**[BlackScreen](https://github.com/ataberkcemunal/BlackScreen)** `Swift`\
-Turn off your MacBook’s built-in screen while using an external monitor.
+**[BlackScreen](https://github.com/ataberkcemunal/BlackScreen)** &nbsp;<img src="assets/languages/swift.svg" width="18" height="18" align="absmiddle" alt="Swift" title="Swift">\
+Black out the MacBook display while keeping external monitors active. Notifications stay visible, and a three-finger swipe brings back the desktop.
 
 ## <img src="assets/userscripts.svg" width="26" height="26" align="absmiddle" alt=""> Userscripts
 
-**[Video Downloader](https://github.com/ataberkcemunal/video-downloader)** `JavaScript`\
-Capture MP4, HLS, DASH, and MSE videos and merge separate tracks in your browser.
+**[Instagram Downloader](https://github.com/ataberkcemunal/instagram-downloader)** &nbsp;<img src="assets/languages/javascript.svg" width="18" height="18" align="absmiddle" alt="JavaScript" title="JavaScript">\
+Browse profile galleries and save posts, Reels, stories, and highlights in batches. The **[follower tracker](https://github.com/ataberkcemunal/instagram-downloader#follow-and-follower-tracker-takip-takibi)** compares scans to show new followers, unfollows, username changes, and who doesn’t follow back.
 
-**[Instagram Downloader](https://github.com/ataberkcemunal/instagram-downloader)** `JavaScript`\
-Save photos, videos, stories, and highlights directly from Instagram.
+**[Video Downloader](https://github.com/ataberkcemunal/video-downloader)** &nbsp;<img src="assets/languages/javascript.svg" width="18" height="18" align="absmiddle" alt="JavaScript" title="JavaScript">\
+Capture MP4, HLS, DASH, and MSE video or record live streams. Choose audio and subtitles, then merge tracks into an MP4 in the browser without FFmpeg.
 
-**[TikTok Downloader](https://github.com/ataberkcemunal/tiktok-downloader)** `JavaScript`\
-Save videos and photo posts in the best available quality without a watermark.
+**[X Downloader](https://github.com/ataberkcemunal/x-downloader)** &nbsp;<img src="assets/languages/javascript.svg" width="18" height="18" align="absmiddle" alt="JavaScript" title="JavaScript">\
+Save full-size photos and the highest-bitrate MP4s for videos and GIFs, including media from quoted posts. Resume profile downloads without repeating saved posts.
 
-**[X Downloader](https://github.com/ataberkcemunal/x-downloader)** `JavaScript`\
-Download every photo and video in a post at the highest available quality.
+**[TikTok Downloader](https://github.com/ataberkcemunal/tiktok-downloader)** &nbsp;<img src="assets/languages/javascript.svg" width="18" height="18" align="absmiddle" alt="JavaScript" title="JavaScript">\
+Browse profile galleries and save videos, photo sets, stories, and profile pictures. The script ranks videos by resolution and bitrate and can save watermark-free versions when available.
 
 ## <img src="assets/data.svg" width="26" height="26" align="absmiddle" alt=""> Data & visualization
 
-**[Türkiye Etnik Haritası](https://github.com/ataberkcemunal/turkiye-etnik-haritasi)** `JavaScript`\
-Explore an interactive vector atlas of Türkiye. [Live demo ↗](https://ataberkcemunal.github.io/turkiye-etnik-haritasi/)
+**[Türkiye Etnik Haritası](https://github.com/ataberkcemunal/turkiye-etnik-haritasi)** &nbsp;<img src="assets/languages/javascript.svg" width="18" height="18" align="absmiddle" alt="JavaScript" title="JavaScript">\
+Explore a vector atlas of Türkiye’s 81 provinces and 973 districts. Filter by group, measure colored areas in km², and export regional maps with historical sources. [Live demo ↗](https://ataberkcemunal.github.io/turkiye-etnik-haritasi/)
 
-**[ChatStatsForWhatsApp](https://github.com/ataberkcemunal/ChatStatsForWhatsApp)** `Python`\
-Turn Turkish WhatsApp chat exports into PDF reports on message counts, activity, and emoji use.
+**[ChatStatsForWhatsApp](https://github.com/ataberkcemunal/ChatStatsForWhatsApp)** &nbsp;<img src="assets/languages/python.svg" width="18" height="18" align="absmiddle" alt="Python" title="Python">\
+Generate PDF and Markdown reports locally from Turkish WhatsApp exports. Compare activity, conversation starters, and each person’s distinctive phrases. [Sample report ↗](https://github.com/ataberkcemunal/ChatStatsForWhatsApp/blob/main/SAMPLE_REPORT.md)
