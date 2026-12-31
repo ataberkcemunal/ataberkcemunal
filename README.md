@@ -25,9 +25,3 @@ I build small, polished tools: native macOS apps, userscripts and web apps. I'm 
 
 - 🗺️ **[Türkiye Etnik Haritası](https://github.com/ataberkcemunal/turkiye-etnik-haritasi)**: Interactive vector atlas of Türkiye ([live demo](https://ataberkcemunal.github.io/turkiye-etnik-haritasi/)). `JavaScript`
 - 📊 **[ChatStatsForWhatsApp](https://github.com/ataberkcemunal/ChatStatsForWhatsApp)**: Detailed statistics from WhatsApp chat exports. `Python`
-
-## Tech
-
-- **Languages:** Swift, TypeScript, JavaScript, Python, C#, SQL
-- **Frameworks:** SwiftUI, React, Node.js, LangGraph
-- **Cloud:** Docker, Kubernetes, Google Cloud
