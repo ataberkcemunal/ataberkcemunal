@@ -20,6 +20,9 @@ I build **native macOS apps**, **userscripts**, and **web tools**. I’m also in
 **[Portfolio Tracker](https://github.com/ataberkcemunal/portfolio-tracker)** &nbsp;<img src="assets/languages/typescript.svg" width="18" height="18" align="absmiddle" alt="TypeScript" title="TypeScript">\
 Track investments, cash flow, debt, and spending across currencies, offline or in a private web app. Separate price changes from currency effects and compare returns with a money market fund.
 
+**[Nowpad](https://github.com/ataberkcemunal/nowpad)** &nbsp;<img src="assets/languages/typescript.svg" width="18" height="18" align="absmiddle" alt="TypeScript" title="TypeScript">\
+Write temporary notes in a block editor with checklists, code, and LaTeX. Sync across tabs in the same browser, set an auto-clear timer, or export as Markdown, text, or HTML. [Open Nowpad ↗](https://nowpad.vercel.app/)
+
 **[Lumos](https://github.com/ataberkcemunal/Lumos)** &nbsp;<img src="assets/languages/swift.svg" width="18" height="18" align="absmiddle" alt="Swift" title="Swift">\
 Control two WiZ lights together or separately from the macOS menu bar. Adjust brightness, color, and warmth over the local network and save favorites without a cloud account.
 
